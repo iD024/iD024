@@ -87,7 +87,9 @@ A Mechatronics student building intelligent systems across AI, Robotics, Embedde
 
 ## Featured Projects
 
-[Agentic-Engineering-Mentor](https://github.com/iD024/Antigravity-Engineering-Mentor) -- An Agentic Skill which helps users build projects by their own hands instead of copy-paste
+[Agentic-Engineering-Mentor](https://github.com/iD024/Antigravity-Engineering-Mentor) -- An Agentic Skill which helps users build projects by their own hands instead of copy-paste [Use the version in Releases page only!]
+
+[RC Recevier](https://github.com/iD024/RCRecevier) -- A fully custom built RC Receiver for STM32 with 8-Channel Servo PWM Outputs, SBUS & IBUS Outputs
 
 [Pranshu Shop](https://www.pranshushop.com/) -- Fully working e-commerce App using NEXTJS and Supabase
 
