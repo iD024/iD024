@@ -29,12 +29,6 @@ A Mechatronics student building intelligent systems across AI, Robotics, Embedde
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-### AI & Machine Learning
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![JAX](https://img.shields.io/badge/JAX-FF6F00?style=for-the-badge)
-![Flax](https://img.shields.io/badge/Flax-000000?style=for-the-badge)
-
 ### Web Development
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
@@ -89,7 +83,11 @@ A Mechatronics student building intelligent systems across AI, Robotics, Embedde
 
 [Ship](https://github.com/iD024/ship) -- A skill for antigraivty software development
 
-[RC Recevier](https://github.com/iD024/RCRecevier) -- A fully custom built RC Receiver for STM32 with 8-Channel Servo PWM Outputs, SBUS & IBUS Outputs
+[Gym Widget]
+
+[PersonalOS]
+
+[STM32Scope]
 
 [Pranshu Shop](https://www.pranshushop.com/) -- Fully working e-commerce App using NEXTJS and Supabase
 
